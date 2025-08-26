@@ -1,0 +1,141 @@
+,date,venue,team_a,score_a,team_b,score_B,state
+0,2024-09-13,Vivekananda Yuba Bharati Krirangan,Mohun Bagan Super Giant,2,Mumbai City FC,2, Kolkata
+1,2024-09-14,Kalinga Stadium,Odisha FC,2,Chennaiyin FC,3, Bhubaneswar
+2,2024-09-15,Jawaharlal Nehru Stadium,Kerala Blasters FC,1,Punjab FC,2, Kochi
+3,2024-09-16,Kishore Bharati Krirangan,Mohammedan SC,0,NorthEast United FC,1, Kolkata
+4,2024-09-17,Jawaharlal Nehru Stadium,FC Goa,1,Jamshedpur FC,2, Goa
+5,2024-09-19,Sree Kanteerava Stadium,Bengaluru FC,3,Hyderabad FC,0, Bengaluru
+6,2024-09-20,Jawaharlal Nehru Stadium,Punjab FC,2,Odisha FC,1, New Delhi
+7,2024-09-21,JRD Tata Sports Complex,Jamshedpur FC,3,Mumbai City FC,2, Jamshedpur
+8,2024-09-22,Jawaharlal Nehru Stadium,Kerala Blasters FC,2,East Bengal FC,1, Kochi
+9,2024-09-23,Vivekananda Yuba Bharati Krirangan,Mohun Bagan Super Giant,3,NorthEast United FC,2, Kolkata
+10,2024-09-25,Jawaharlal Nehru Stadium,Punjab FC,2,Hyderabad FC,0, New Delhi
+11,2024-09-26,Jawaharlal Nehru Stadium,Chennaiyin FC,0,Mohammedan SC,1, Chennai
+12,2024-09-27,Vivekananda Yuba Bharati Krirangan,East Bengal FC,2,FC Goa,3, Kolkata
+13,2024-09-28,Kalinga Stadium,Odisha FC,2,Jamshedpur FC,1, Bhubaneswar
+14,2024-09-29,Indira Gandhi Athletic Stadium,NorthEast United FC,1,Kerala Blasters FC,1, Guwahati
+15,2024-10-01,G.M.C. Balayogi Athletic Stadium,Hyderabad FC,0,Chennaiyin FC,0, Hyderabad
+16,2024-10-02,Mumbai Football Arena,Mumbai City FC,0,Bengaluru FC,0, Mumbai
+17,2024-10-03,Kalinga Stadium,Odisha FC,2,Kerala Blasters FC,2, Bhubaneswar
+18,2024-10-04,Jawaharlal Nehru Stadium,FC Goa,3,NorthEast United FC,3, Goa
+19,2024-10-05,JRD Tata Sports Complex,Jamshedpur FC,2,East Bengal FC,0, Jamshedpur
+20,2024-10-17,Indira Gandhi Athletic Stadium,NorthEast United FC,2,Chennaiyin FC,3, Guwahati
+21,2024-10-18,Sree Kanteerava Stadium,Bengaluru FC,1,Punjab FC,0, Bengaluru
+22,2024-10-19,Jawaharlal Nehru Stadium,FC Goa,1,Mumbai City FC,2, Goa
+23,2024-10-20,Kishore Bharati Krirangan,Mohammedan SC,1,Kerala Blasters FC,2, Kolkata
+24,2024-10-21,JRD Tata Sports Complex,Jamshedpur FC,2,Hyderabad FC,1, Jamshedpur
+25,2024-10-22,Kalinga Stadium,Odisha FC,2,East Bengal FC,1, Bhubaneswar
+26,2024-10-24,Jawaharlal Nehru Stadium,Chennaiyin FC,2,FC Goa,2, Chennai
+27,2024-10-25,Jawaharlal Nehru Stadium,Kerala Blasters FC,1,Bengaluru FC,3, Kochi
+28,2024-10-26,Indira Gandhi Athletic Stadium,NorthEast United FC,5,Jamshedpur FC,0, Guwahati
+29,2024-10-27,Mumbai Football Arena,Mumbai City FC,1,Odisha FC,1, Mumbai
+30,2024-10-30,G.M.C. Balayogi Athletic Stadium,Hyderabad FC,0,Mohun Bagan Super Giant,2, Hyderabad
+31,2024-10-31,Jawaharlal Nehru Stadium,Punjab FC,3,Chennaiyin FC,2, New Delhi
+32,2024-11-02,Jawaharlal Nehru Stadium,FC Goa,3,Bengaluru FC,0, Goa
+33,2024-11-03,Indira Gandhi Athletic Stadium,NorthEast United FC,3,Odisha FC,2, Guwahati
+34,2024-11-04,JRD Tata Sports Complex,Jamshedpur FC,1,Chennaiyin FC,5, Jamshedpur
+35,2024-11-06,Jawaharlal Nehru Stadium,FC Goa,2,Punjab FC,1, Goa
+36,2024-11-07,Jawaharlal Nehru Stadium,Kerala Blasters FC,1,Hyderabad FC,2, Kochi
+37,2024-11-08,Sree Kanteerava Stadium,Bengaluru FC,2,NorthEast United FC,2, Bengaluru
+38,2024-11-09,Jawaharlal Nehru Stadium,Chennaiyin FC,1,Mumbai City FC,1, Chennai
+39,2024-11-10,Kalinga Stadium,Odisha FC,1,Mohun Bagan Super Giant,1, Bhubaneswar
+40,2024-11-23,Jawaharlal Nehru Stadium,Punjab FC,1,NorthEast United FC,2, New Delhi
+41,2024-11-24,Jawaharlal Nehru Stadium,Kerala Blasters FC,3,Chennaiyin FC,0, Kochi
+42,2024-11-25,G.M.C. Balayogi Athletic Stadium,Hyderabad FC,0,Odisha FC,6, Hyderabad
+43,2024-11-26,Mumbai Football Arena,Mumbai City FC,0,Punjab FC,3, Mumbai
+44,2024-11-27,Kishore Bharati Krirangan,Mohammedan SC,1,Bengaluru FC,2, Kolkata
+45,2024-11-28,Jawaharlal Nehru Stadium,Kerala Blasters FC,0,FC Goa,1, Kochi
+46,2024-11-29,Vivekananda Yuba Bharati Krirangan,East Bengal FC,1,NorthEast United FC,0, Kolkata
+47,2024-11-30,Mumbai Football Arena,Mumbai City FC,1,Hyderabad FC,0, Mumbai
+48,2024-12-01,Kalinga Stadium,Odisha FC,4,Bengaluru FC,2, Bhubaneswar
+49,2024-12-02,JRD Tata Sports Complex,Jamshedpur FC,3,Mohammedan SC,1, Jamshedpur
+50,2024-12-04,G.M.C. Balayogi Athletic Stadium,Hyderabad FC,0,FC Goa,2, Hyderabad
+51,2024-12-05,Kalinga Stadium,Odisha FC,0,Mumbai City FC,0, Bhubaneswar
+52,2024-12-06,Jawaharlal Nehru Stadium,Punjab FC,2,Mohammedan SC,0, New Delhi
+53,2024-12-07,Jawaharlal Nehru Stadium,Chennaiyin FC,0,East Bengal FC,2, Chennai
+54,2024-12-08,Indira Gandhi Athletic Stadium,NorthEast United FC,0,Mohun Bagan Super Giant,2, Guwahati
+55,2024-12-11,Jawaharlal Nehru Stadium,Chennaiyin FC,1,Hyderabad FC,0, Chennai
+56,2024-12-12,Vivekananda Yuba Bharati Krirangan,East Bengal FC,1,Odisha FC,2, Kolkata
+57,2024-12-13,JRD Tata Sports Complex,Jamshedpur FC,2,Punjab FC,1, Jamshedpur
+58,2024-12-14,Sree Kanteerava Stadium,Bengaluru FC,2,FC Goa,2, Bengaluru
+59,2024-12-15,Kishore Bharati Krirangan,Mohammedan SC,0,Mumbai City FC,1, Kolkata
+60,2024-12-17,Vivekananda Yuba Bharati Krirangan,East Bengal FC,4,Punjab FC,2, Kolkata
+61,2024-12-20,Jawaharlal Nehru Stadium,FC Goa,2,Mohun Bagan Super Giant,1, Goa
+62,2024-12-21,Mumbai Football Arena,Mumbai City FC,1,Chennaiyin FC,0, Mumbai
+63,2024-12-22,Jawaharlal Nehru Stadium,Kerala Blasters FC,3,Mohammedan SC,0, Kochi
+64,2024-12-23,G.M.C. Balayogi Athletic Stadium,Hyderabad FC,2,NorthEast United FC,5, Hyderabad
+65,2024-12-26,Jawaharlal Nehru Stadium,Punjab FC,1,Mohun Bagan Super Giant,3, New Delhi
+66,2024-12-27,Kishore Bharati Krirangan,Mohammedan SC,0,Odisha FC,0, Kolkata
+67,2024-12-28,G.M.C. Balayogi Athletic Stadium,Hyderabad FC,1,East Bengal FC,1, Hyderabad
+68,2024-12-29,JRD Tata Sports Complex,Jamshedpur FC,1,Kerala Blasters FC,0, Jamshedpur
+69,2024-12-30,Mumbai Football Arena,Mumbai City FC,0,NorthEast United FC,3, Mumbai
+70,2025-01-02,Vivekananda Yuba Bharati Krirangan,Mohun Bagan Super Giant,3,Hyderabad FC,0, Kolkata
+71,2025-01-03,Indira Gandhi Athletic Stadium,NorthEast United FC,0,Mohammedan SC,0, Guwahati
+72,2025-01-04,Kalinga Stadium,Odisha FC,2,FC Goa,4, Bhubaneswar
+73,2025-01-05,Jawaharlal Nehru Stadium,Punjab FC,0,Kerala Blasters FC,1, New Delhi
+74,2025-01-06,Vivekananda Yuba Bharati Krirangan,East Bengal FC,2,Mumbai City FC,3, Kolkata
+75,2025-01-08,Jawaharlal Nehru Stadium,FC Goa,1,Hyderabad FC,1, Goa
+76,2025-01-09,Jawaharlal Nehru Stadium,Chennaiyin FC,2,Odisha FC,2, Chennai
+77,2025-01-10,Indira Gandhi Athletic Stadium,NorthEast United FC,1,Punjab FC,1, Guwahati
+78,2025-01-11,Sree Kanteerava Stadium,Bengaluru FC,0,Mohammedan SC,1, Bengaluru
+79,2025-01-12,Mumbai Football Arena,Mumbai City FC,0,Jamshedpur FC,3, Mumbai
+80,2025-01-13,Jawaharlal Nehru Stadium,Kerala Blasters FC,3,Odisha FC,2, Kochi
+81,2025-01-14,Indira Gandhi Athletic Stadium,NorthEast United FC,1,FC Goa,1, Guwahati
+82,2025-01-15,Kishore Bharati Krirangan,Mohammedan SC,2,Chennaiyin FC,2, Kolkata
+83,2025-01-16,Jawaharlal Nehru Stadium,Punjab FC,1,Mumbai City FC,1, New Delhi
+84,2025-01-17,JRD Tata Sports Complex,Jamshedpur FC,1,Mohun Bagan Super Giant,1, Jamshedpur
+85,2025-01-18,G.M.C. Balayogi Athletic Stadium,Hyderabad FC,1,Bengaluru FC,1, Hyderabad
+86,2025-01-19,Jawaharlal Nehru Stadium,FC Goa,1,East Bengal FC,0, Goa
+87,2025-01-21,Jawaharlal Nehru Stadium,Chennaiyin FC,0,Mohun Bagan Super Giant,0, Chennai
+88,2025-01-22,Sree Kanteerava Stadium,Bengaluru FC,2,Odisha FC,3, Bengaluru
+89,2025-01-23,G.M.C. Balayogi Athletic Stadium,Hyderabad FC,3,Jamshedpur FC,2, Hyderabad
+90,2025-01-24,Vivekananda Yuba Bharati Krirangan,East Bengal FC,2,Kerala Blasters FC,1, Kolkata
+91,2025-01-25,Jawaharlal Nehru Stadium,FC Goa,2,Chennaiyin FC,0, Goa
+92,2025-01-26,Mumbai Football Arena,Mumbai City FC,3,Mohammedan SC,0, Mumbai
+93,2025-01-27,Vivekananda Yuba Bharati Krirangan,Mohun Bagan Super Giant,1,Bengaluru FC,0, Kolkata
+94,2025-01-28,Jawaharlal Nehru Stadium,Punjab FC,1,Jamshedpur FC,2, New Delhi
+95,2025-01-29,Indira Gandhi Athletic Stadium,NorthEast United FC,4,Hyderabad FC,1, Guwahati
+96,2025-01-30,Jawaharlal Nehru Stadium,Chennaiyin FC,1,Kerala Blasters FC,3, Chennai
+97,2025-01-31,Mumbai Football Arena,Mumbai City FC,0,East Bengal FC,0, Mumbai
+98,2025-02-01,Jawaharlal Nehru Stadium,Punjab FC,3,Bengaluru FC,2, New Delhi
+99,2025-02-02,JRD Tata Sports Complex Stadium,Jamshedpur FC,3,FC Goa,1,Jamshedpur
+100,2025-02-03,Kalinga Stadium,Odisha FC,2,NorthEast United FC,2,Bhubaneswar
+101,2025-02-05,Vivekananda Yuba Bharati Krirangan Stadium,Mohun Bagan Super Giant,3,Punjab FC,0,Kolkata
+102,2025-02-06,Jawaharlal Nehru Stadium Goa,FC Goa,2,Odisha FC,1,Goa
+103,2025-02-07,Jawaharlal Nehru Stadium,NorthEast United FC,0,Mumbai City FC,2,Shillong
+104,2025-02-08,G.M.C. Balayogi Athletic Stadium,Hyderabad FC,3,Mohammedan SC,1,Hyderabad
+105,2025-02-09,Sree Kanteerava Stadium,Bengaluru FC,3,Jamshedpur FC,0,Bengaluru
+106,2025-02-10,Kalinga Stadium,Odisha FC,1,Punjab FC,1,Bhubaneswar
+107,2025-02-12,Mumbai Football Arena,Mumbai City FC,1,FC Goa,3,Mumbai
+108,2025-02-13,JRD Tata Sports Complex Stadium,Jamshedpur FC,0,NorthEast United FC,2,Jamshedpur
+109,2025-02-14,Kalinga Stadium,Odisha FC,3,Hyderabad FC,1,Bhubaneswar
+110,2025-02-15,Jawaharlal Nehru Stadium,Chennaiyin FC,2,Punjab FC,1,Chennai
+111,2025-02-16,Vivekananda Yuba Bharati Krirangan Stadium,Mohammedan SC,1,East Bengal FC,3,Kolkata
+112,2025-02-19,G.M.C. Balayogi Athletic Stadium,Hyderabad FC,0,Mumbai City FC,0,Hyderabad
+113,2025-02-20,Kishore Bharati Krirangan,Mohammedan SC,0,Jamshedpur FC,2,Kolkata
+114,2025-02-21,Jawaharlal Nehru Stadium,NorthEast United FC,0,Bengaluru FC,2,Shillong
+115,2025-02-22,Jawaharlal Nehru Stadium,Punjab FC,1,East Bengal FC,3,Delhi
+116,2025-02-23,Vivekananda Yuba Bharati Krirangan Stadium,Mohun Bagan Super Giant,1,Odisha FC,0,Kolkata
+117,2025-02-25,Sree Kanteerava Stadium,Bengaluru FC,1,Chennaiyin FC,0,Bengaluru
+118,2025-02-26,Vivekananda Yuba Bharati Krirangan Stadium,East Bengal FC,2,Hyderabad FC,0,Kolkata
+119,2025-02-27,Jawaharlal Nehru Stadium,Punjab FC,0,FC Goa,1,Delhi
+120,2025-02-28,Kalinga Stadium,Odisha FC,0,Mohammedan SC,0,Bhubaneswar
+121,2025-03-01,Mumbai Football Arena,Mumbai City FC,2,Mohun Bagan Super Giant,2,Mumbai
+122,2025-03-02,Vivekananda Yuba Bharati Krirangan Stadium,East Bengal FC,1,Bengaluru FC,1,Kolkata
+123,2025-03-03,Jawaharlal Nehru Stadium,Chennaiyin FC,0,NorthEast United FC,3,Chennai
+124,2025-03-04,Jawaharlal Nehru Stadium Goa,FC Goa,2,Mohammedan SC,0,Goa
+125,2025-03-05,JRD Tata Sports Complex Stadium,Jamshedpur FC,2,Odisha FC,3,Jamshedpur
+126,2025-03-06,G.M.C. Balayogi Athletic Stadium,Hyderabad FC,1,Punjab FC,3,Hyderabad
+127,2025-03-07,Jawaharlal Nehru Stadium,Kerala Blasters FC,1,Mumbai City FC,0,Kochi
+128,2025-03-08,Jawaharlal Nehru Stadium,NorthEast United FC,4,East Bengal FC,0,Shillong
+129,2025-03-09,Jawaharlal Nehru Stadium,Chennaiyin FC,5,Jamshedpur FC,2,Chennai
+130,2025-03-10,Kishore Bharati Krirangan,Mohammedan SC,2,Punjab FC,2,Kolkata
+131,2025-03-11,Sree Kanteerava Stadium,Bengaluru FC,0,Mumbai City FC,2,Bengaluru
+132,2025-03-12,G.M.C. Balayogi Athletic Stadium,Hyderabad FC,1,Kerala Blasters FC,1,Hyderabad
+133,2025-03-29,Sree Kanteerava Stadium,Bengaluru FC,5,Mumbai City FC,0, Bengaluru
+134,2025-03-30,Jawaharlal Nehru Stadium,NorthEast United FC,0,Jamshedpur FC,2, Shillong
+135,2025-04-02,Sree Kanteerava Stadium,Bengaluru FC,2,FC Goa,0, Bengaluru
+136,2025-04-03,JRD Tata Sports Complex,Jamshedpur FC,2,Mohun Bagan Super Giant,1, Jamshedpur
+137,2025-04-06,Jawaharlal Nehru Stadium,FC Goa,2,Bengaluru FC,1, Goa
+138,2025-04-07,Vivekananda Yuba Bharati Krirangan,Mohun Bagan Super Giant,2,Jamshedpur FC,0, Kolkata
+139,2025-04-12,Vivekananda Yuba Bharati Krirangan,Mohun Bagan Super Giant,2,Bengaluru FC,1, Kolkata
